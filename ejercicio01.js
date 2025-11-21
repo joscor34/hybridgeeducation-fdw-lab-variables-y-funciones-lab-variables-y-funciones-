@@ -2,7 +2,8 @@
 // Modifica la siguiente función creando una nueva variable llamada nombre y asignándole tu nombre. La función debe retornar esta nueva variable que contiene tu nombre
 
 function obtenerNombre() {
-    // Escribe tu código aquí
+    nombre = "Bryan";
+    return("Hola!, mi nombre es: " + nombre);
 }
 
 // No modificar.
