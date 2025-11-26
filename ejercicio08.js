@@ -4,7 +4,9 @@
 //Ejemplos:
 // concatenarCadenas("Hola", "Mundo") => "HolaMundo"
 // concatenarCadenas("Frase", "de prueba") => "Frasede prueba"
-
+function concatenarCadenas(cadena1, cadena2) {
+    return cadena1 + " " + cadena2;
+}
 //escribe aquí tu función. Recuerda que el nombre de la función debe ser exactamente "concatenarCadenas"
 
 // Exporta la función para que pueda ser utilizada en las pruebas
