@@ -3,6 +3,9 @@
 
 function obtenerNombre() {
     // Escribe tu código aquí
+    const nombre = "Cloee Senses";
+    return nombre;
+
 }
 
 // No modificar.

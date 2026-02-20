@@ -7,6 +7,11 @@
 
 function invertirCadena(cadena) {
     // Escribe tu código aquí
+    let cadenaInvertida = "";
+    for (let i = cadena.length - 1; i >= 0; i--) {
+        cadenaInvertida += cadena[i];
+    }
+    return cadenaInvertida;
 }
 
 // Exporta la función para que pueda ser utilizada en las pruebas
