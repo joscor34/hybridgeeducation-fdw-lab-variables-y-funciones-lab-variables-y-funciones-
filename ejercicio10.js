@@ -7,8 +7,16 @@
 
 function invertirCadena(cadena) {
     // Escribe tu código aquí
+    let reverseText =" ";
+    for(let i = cadena.length -1 ; i >= 0 ;i-- ){
+        reverseText += cadena[i];
+    }
+
+    return reverseText;
 }
 
+
+console.log(invertirCadena('Daft punk'));
 // Exporta la función para que pueda ser utilizada en las pruebas
 module.exports = {
     invertirCadena
