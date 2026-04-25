@@ -3,6 +3,17 @@
 
 //Escribe tu función aquí
 
+function sumar(x,y){
+
+    let sum = 'La suma de los valores es: ' + (x + y);
+    return sum;
+
+}
+
+let x = 20;
+let y = 40;
+
+console.log(sumar(x,y));
 
 // Exporta la función para que pueda ser utilizada en las pruebas
 module.exports = {
