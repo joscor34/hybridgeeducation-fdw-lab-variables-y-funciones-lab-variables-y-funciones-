@@ -3,6 +3,11 @@
 
 //escribe tu función aquí. Recuerda que el nombre de la función debe ser exactamente "esPar"
 
+function esPar(numero) {
+    return numero % 2 === 0;
+}
+console.log(esPar(4)); // Debería retornar true
+console.log(esPar(7)); // Debería retornar false
 
 // Exporta la función para que pueda ser utilizada en las pruebas
 module.exports = {

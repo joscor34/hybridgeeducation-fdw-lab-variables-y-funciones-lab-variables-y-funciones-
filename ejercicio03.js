@@ -2,6 +2,11 @@
 // Declara una función llamada "sumar" que acepte dos parámetros (a y b) y retorne su suma
 
 //Escribe tu función aquí
+function sumar(a, b) {
+    return a + b; // Retorna la suma de a y b
+}
+
+console.log(sumar(5, 3));
 
 
 // Exporta la función para que pueda ser utilizada en las pruebas
