@@ -3,6 +3,8 @@
 
 function obtenerNombre() {
     // Escribe tu código aquí
+    let nombre = "Luis Isaías Sánchez Salinas"
+    return nombre;
 }
 
 // No modificar.
