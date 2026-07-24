@@ -3,6 +3,8 @@
 
 function obtenerNombre() {
     // Escribe tu código aquí
+    const nombre = "Bryan Alexander Morales Roblero";
+    return nombre;
 }
 
 // No modificar.
