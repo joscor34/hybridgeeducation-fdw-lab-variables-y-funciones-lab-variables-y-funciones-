@@ -6,8 +6,13 @@
 // concatenarCadenas("Frase", "de prueba") => "Frasede prueba"
 
 //escribe aquí tu función. Recuerda que el nombre de la función debe ser exactamente "concatenarCadenas"
-
+function concatenarCadenas(cadena1, cadena2) {
+    let resultado = cadena1 + cadena2;
+    return resultado;
+}   
 // Exporta la función para que pueda ser utilizada en las pruebas
 module.exports = {
     concatenarCadenas
 };
+
+console.log(concatenarCadenas("Shun", "de Andromeda"));
